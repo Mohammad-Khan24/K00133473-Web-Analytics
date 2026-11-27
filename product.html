@@ -33,7 +33,7 @@
       <div class="card">
         <h3>Sample Product</h3>
         <p>Placeholder product description. In a real deployment, this is exactly the kind of page you'd want a custom "add_to_cart" or "purchase" event on (see the lecture's Custom Events slide).</p>
-        <button onclick="alert('This is a static template — no real cart exists. In GA4 terms, a real button here would fire a custom event.')">Add to Cart</button>
+        <button onclick="gtag('event', 'add_to_cart'); alert('Product added to cart for GA4 tracking demonstration.')">Add to Cart</button>
       </div>
       <a href="index.html">&larr; Back to Home</a>
     
